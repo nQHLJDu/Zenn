@@ -1,0 +1,22 @@
+{
+  "name": "zenn",
+  "version": "1.0.0",
+  "description": "Zenn の記事と本",
+  "scripts": {
+    "preview": "zenn preview",
+    "new:article": "zenn new:article",
+    "new:book": "zenn new:book"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nQHLJDu/Zenn.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nQHLJDu/Zenn/issues"
+  },
+  "homepage": "https://github.com/nQHLJDu/Zenn#readme",
+  "devDependencies": {
+    "zenn-cli": "^0.5.18"
+  },
+  "private": true
+}
